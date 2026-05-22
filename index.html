@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LegalKonstruksi.id</title>
+<meta name="description" content="Jasa Pembuatan SBUJK, SKK & Sewa SKK Resmi Seluruh Indonesia">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link rel="stylesheet" href="style.css">
+
+
+<style>
+:root{
+  --primary:#1E293B;
+  --secondary:#F59E0B;
+  --light:#F8FAFC;
+  --white:#ffffff;
+  --text:#334155;
+  --heading:#0F172A;
+}
+
+body{
+  background:var(--light);
+  color:var(--text);
+  font-family:'Poppins',sans-serif;
+  line-height:1.7;
+}
+
+/* NAVBAR */
+header{
+  background:#ffffff;
+  box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.logo{
+  color:var(--heading);
+}
+
+.logo span{
+  color:var(--secondary);
+}
+
+.nav-links a{
+  color:var(--text);
+}
+
+.nav-links a:hover{
+  color:var(--secondary);
+}
+
+/* HERO */
+.hero{
+  background:
+  linear-gradient(rgba(15,23,42,.82), rgba(15,23,42,.82)),
+  url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1400');
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  overflow:hidden;
+  color:#fff;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:
+  linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size:40px 40px;
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+
+.hero p{
+  color:#E2E8F0;
+}
+
+/* SECTION */
+section{
+  padding:80px 8%;
+}
+
+.section-title h2{
+  color:var(--heading);
+  position:relative;
+  display:inline-block;
+  padding-bottom:12px;
+}
+
+.section-title h2::after{
+  content:"";
+  width:70px;
+  height:4px;
+  background:var(--secondary);
+  position:absolute;
+  left:0;
+  bottom:0;
+  border-radius:10px;
+}
+
+/* CARD */
+.card,
+.price-card,
+.article-box,
+.faq-item{
+  background:var(--white);
+  border:1px solid rgba(245,158,11,.12);
+  box-shadow:0 10px 25px rgba(0,0,0,.05);
+  border-radius:18px;
+  transition:.3s;
+  color:var(--text);
+}
+
+.card:hover,
+.price-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.card h3,
+.price-card h3,
+.article-box h2{
+  color:var(--heading);
+}
+
+.card i{
+  color:var(--secondary);
+  font-size:42px;
+}
+
+/* TIMELINE */
+.timeline-grid div{
+  background:#fff;
+  border-left:4px solid var(--secondary);
+  color:var(--text);
+  padding:16px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+/* BUTTON */
+.btn-primary,
+.btn-nav,
+.price-card a,
+.cta a{
+  background:var(--secondary);
+  color:#fff;
+  border-radius:10px;
+  padding:12px 22px;
+  display:inline-block;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.btn-secondary{
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:10px;
+  padding:12px 22px;
+  text-decoration:none;
+}
+
+.btn-primary:hover,
+.btn-nav:hover,
+.price-card a:hover,
+.cta a:hover{
+  opacity:.92;
+  transform:translateY(-2px);
+}
+
+/* CTA */
+.cta{
+  background:
+  linear-gradient(rgba(15,23,42,.9), rgba(15,23,42,.9)),
+  url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1400');
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  border-radius:24px;
+  margin:40px 8%;
+}
+
+.cta p{
+  color:#CBD5E1;
+}
+
+/* FAQ */
+.faq-question{
+  color:var(--heading);
+  background:none;
+}
+
+/* FOOTER */
+footer{
+  background:var(--primary);
+  color:#CBD5E1;
+}
+
+footer h3{
+  color:#fff;
+}
+</style>
+
+
+</head>
+
+<body>
+
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+
+<header>
+<nav class="navbar">
+  <div class="logo">
+    <i class="fa-solid fa-building-shield"></i>
+    LegalKonstruksi<span>.id</span>
+  </div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#layanan">Layanan</a></li>
+    <li><a href="#artikel">Artikel</a></li>
+    <li><a href="#harga">Harga</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+
+  <a href="https://wa.me/6281215302144" class="btn-nav">Hubungi Kami</a>
+
+  <div class="hamburger" id="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="overlay"></div>
+
+<div class="hero-content" data-aos="fade-up">
+  <div class="badges">
+    <span>Legal & Resmi</span>
+    <span>Fast Process</span>
+    <span>Support Indonesia</span>
+  </div>
+
+  <h1>Jasa Pembuatan SBUJK, SKK & Sewa SKK Resmi Seluruh Indonesia</h1>
+
+  <p>
+    Proses cepat, legal resmi, harga terjangkau mulai 2 jutaan,
+    dan terima beres sampai selesai.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="https://wa.me/6281215302144" class="btn-primary">Konsultasi Gratis</a>
+    <a href="https://wa.me/6281215302144" class="btn-secondary">Chat WhatsApp</a>
+  </div>
+</div>
+</section>
+
+<section class="about">
+<div class="section-title">
+<h2>Solusi Legalitas Konstruksi Profesional</h2>
+</div>
+
+<p>
+LegalKonstruksi.id adalah jasa profesional yang bergerak di bidang pengurusan legalitas perusahaan konstruksi seperti SBUJK, SKK Konstruksi, dan layanan sewa SKK resmi untuk kebutuhan tender maupun operasional perusahaan.
+</p>
+
+<p>
+Kami membantu kontraktor dan perusahaan konstruksi di seluruh Indonesia mendapatkan sertifikasi dengan proses yang lebih mudah, cepat, dan aman tanpa harus repot mengurus sendiri.
+</p>
+
+<p>
+Didukung tim berpengalaman dan memahami sistem OSS RBA, LPJK, serta regulasi jasa konstruksi terbaru, LegalKonstruksi.id siap menjadi partner legalitas terpercaya untuk perusahaan Anda.
+</p>
+</section>
+
+<section class="services" id="layanan">
+<div class="section-title">
+<h2>Layanan Kami</h2>
+</div>
+
+<div class="service-grid">
+
+<div class="card" data-aos="zoom-in">
+<i class="fa-solid fa-building-shield"></i>
+<h3>Pembuatan SBUJK</h3>
+<p>Pengurusan Sertifikat Badan Usaha Jasa Konstruksi resmi dan cepat.</p>
+</div>
+
+<div class="card" data-aos="zoom-in">
+<i class="fa-solid fa-id-card"></i>
+<h3>Pembuatan SKK</h3>
+<p>Pengurusan SKK tenaga ahli konstruksi seluruh Indonesia.</p>
+</div>
+
+<div class="card" data-aos="zoom-in">
+<i class="fa-solid fa-file-signature"></i>
+<h3>Sewa SKK</h3>
+<p>Layanan sewa SKK terpercaya untuk kebutuhan tender proyek.</p>
+</div>
+
+<div class="card" data-aos="zoom-in">
+<i class="fa-solid fa-rotate"></i>
+<h3>Perpanjangan Sertifikat</h3>
+<p>Upgrade dan perpanjangan legalitas konstruksi resmi.</p>
+</div>
+
+</div>
+</section>
+
+<section class="article-section" id="artikel">
+
+<div class="article-box">
+<h2>Apa Itu SBUJK?</h2>
+
+<p>
+SBUJK atau Sertifikat Badan Usaha Jasa Konstruksi adalah sertifikat resmi yang wajib dimiliki perusahaan jasa konstruksi sebagai bukti bahwa badan usaha telah memenuhi standar dan klasifikasi usaha konstruksi sesuai ketentuan LPJK.
+</p>
+
+<p>
+SBUJK menjadi syarat utama untuk mengikuti tender proyek pemerintah maupun swasta serta meningkatkan kredibilitas perusahaan konstruksi di mata klien. Dengan memiliki SBUJK, perusahaan dianggap lebih profesional dan memenuhi standar legalitas yang berlaku.
+</p>
+
+<p>
+Selain sebagai syarat tender, SBUJK juga membantu perusahaan dalam meningkatkan kepercayaan client, memperluas peluang kerja sama proyek besar, dan meningkatkan nilai perusahaan di bidang jasa konstruksi.
+</p>
+
+</div>
+
+<div class="article-box">
+<h2>Apa Itu SKK Konstruksi?</h2>
+
+<p>
+SKK Konstruksi adalah Sertifikat Kompetensi Kerja yang diberikan kepada tenaga kerja konstruksi sebagai bukti kompetensi dan kemampuan kerja sesuai bidang masing-masing.
+</p>
+
+<p>
+SKK sangat penting untuk memenuhi persyaratan tenaga ahli dalam proses tender proyek maupun pengurusan SBUJK perusahaan. Tanpa SKK, perusahaan akan kesulitan memenuhi standar legalitas konstruksi.
+</p>
+
+<p>
+LegalKonstruksi.id membantu proses pengurusan SKK mulai dari konsultasi, verifikasi dokumen, hingga sertifikat selesai diterbitkan secara resmi.
+</p>
+
+</div>
+
+<div class="article-box">
+<h2>Jasa Sewa SKK Resmi</h2>
+
+<p>
+Layanan sewa SKK menjadi solusi cepat bagi perusahaan yang membutuhkan pemenuhan persyaratan tenaga ahli dalam proses tender maupun pengurusan SBU.
+</p>
+
+<p>
+Kami menyediakan layanan sewa SKK resmi, aman, dan terpercaya dengan proses cepat serta dukungan tenaga ahli profesional dari berbagai bidang konstruksi.
+</p>
+
+<p>
+Seluruh proses dilakukan secara profesional dengan sistem kerja sama yang jelas sehingga aman digunakan untuk kebutuhan legalitas perusahaan konstruksi Anda.
+</p>
+
+</div>
+
+</section>
+
+<section class="advantages">
+
+<div class="section-title">
+<h2>Kenapa Memilih Kami?</h2>
+</div>
+
+<div class="adv-grid">
+
+<div><i class="fa-solid fa-check"></i> Proses Cepat</div>
+<div><i class="fa-solid fa-check"></i> Legal & Resmi</div>
+<div><i class="fa-solid fa-check"></i> Harga Terjangkau</div>
+<div><i class="fa-solid fa-check"></i> Tim Profesional</div>
+<div><i class="fa-solid fa-check"></i> Support Nasional</div>
+<div><i class="fa-solid fa-check"></i> Konsultasi Gratis</div>
+<div><i class="fa-solid fa-check"></i> Terima Beres</div>
+<div><i class="fa-solid fa-check"></i> Data Aman</div>
+
+</div>
+</section>
+
+<section class="timeline">
+<div class="section-title">
+<h2>Alur Pengurusan</h2>
+</div>
+
+<div class="timeline-grid">
+<div>1. Konsultasi</div>
+<div>2. Pengiriman Dokumen</div>
+<div>3. Verifikasi Data</div>
+<div>4. Proses OSS & LPJK</div>
+<div>5. Sertifikat Terbit</div>
+</div>
+</section>
+
+
+<section class="services-extra">
+<div class="section-title">
+<h2>Layanan Tambahan</h2>
+</div>
+
+<div class="service-grid">
+
+<div class="card">
+<i class="fa-solid fa-building-circle-check"></i>
+<h3>Pembuatan SBU</h3>
+<p>Include SKK dan terima beres sampai selesai.</p>
+<strong>Harga Mulai 3 Juta</strong>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-id-card-clip"></i>
+<h3>Pembuatan SKK</h3>
+<p>Proses cepat estimasi 4 hari kerja.</p>
+<strong>Harga Mulai 1 Jutaan</strong>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-file-contract"></i>
+<h3>Proses Akuntan Publik</h3>
+<p>Layanan proses akuntan publik untuk kebutuhan perusahaan.</p>
+<strong>Harga Mulai 15 Juta</strong>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-medal"></i>
+<h3>Sertifikasi ISO</h3>
+<p>Pengurusan sertifikasi ISO perusahaan resmi dan profesional.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-building"></i>
+<h3>Pendirian PT</h3>
+<p>Jasa pendirian PT lengkap dan legal.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-receipt"></i>
+<h3>Pengurusan SPT & Pajak</h3>
+<p>Layanan pengurusan perpajakan dan pelaporan SPT perusahaan.</p>
+</div>
+
+</div>
+</section>
+
+<section class="pricing" id="harga">
+
+<div class="section-title">
+<h2>Paket Harga</h2>
+</div>
+
+<div class="pricing-grid">
+
+<div class="price-card">
+<h3>Paket Hemat</h3>
+<h4>Mulai 2 Jutaan</h4>
+<p>Cocok untuk usaha kecil dan menengah.</p>
+<a href="https://wa.me/6281215302144">Pilih Paket</a>
+</div>
+
+<div class="price-card featured">
+<h3>Paket Profesional</h3>
+<h4>Paling Favorit</h4>
+<p>Solusi lengkap untuk kontraktor profesional.</p>
+<a href="https://wa.me/6281215302144">Pilih Paket</a>
+</div>
+
+<div class="price-card">
+<h3>Paket Terima Beres</h3>
+<h4>Custom</h4>
+<p>Full service sampai sertifikat selesai terbit.</p>
+<a href="https://wa.me/6281215302144">Pilih Paket</a>
+</div>
+
+</div>
+</section>
+
+<section class="faq" id="faq">
+
+<div class="section-title">
+<h2>FAQ</h2>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Berapa lama proses SBUJK?</button>
+<div class="faq-answer">
+<p>Estimasi proses tergantung kelengkapan dokumen dan klasifikasi usaha.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Apakah legal resmi?</button>
+<div class="faq-answer">
+<p>Ya, seluruh proses dilakukan sesuai regulasi dan sistem resmi.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Apakah bisa seluruh Indonesia?</button>
+<div class="faq-answer">
+<p>Kami melayani pengurusan legalitas konstruksi seluruh Indonesia.</p>
+</div>
+</div>
+
+</section>
+
+<section class="cta">
+<h2>Siap Mengurus SBUJK & SKK Tanpa Ribet?</h2>
+<p>Konsultasikan kebutuhan legalitas perusahaan Anda sekarang juga.</p>
+
+<a href="https://wa.me/6281215302144">Chat WhatsApp Sekarang</a>
+</section>
+
+<footer id="kontak">
+
+<h3>LegalKonstruksi.id</h3>
+<p>WhatsApp: 081215302144</p>
+<p>Email: arisuryana456@gmail.com</p>
+<p>Jam Operasional: Senin - Sabtu</p>
+
+<p>© 2026 LegalKonstruksi.id</p>
+
+</footer>
+
+<a href="https://wa.me/6281215302144" class="floating-wa">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
